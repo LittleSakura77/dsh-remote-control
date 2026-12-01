@@ -1,0 +1,43 @@
+{
+  "name": "dsh-remote-lan",
+  "version": "0.1.1",
+  "description": "DSH-Remote-LAN client half for DSHM: agent tools plus a GUI panel to view and control a remote desktop DSH (sessions, tasks, prompts) over the LAN. Install on the HarmonyOS DSHM.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "remote",
+    "lan",
+    "dshm"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./plugin.js",
+  "dsh": {
+    "client": {
+      "platform": "web"
+    }
+  },
+  "exports": {
+    ".": "./plugin.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "plugin.js",
+    "client.js",
+    "src/",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/schemastery": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.0"
+  }
+}

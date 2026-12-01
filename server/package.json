@@ -1,0 +1,36 @@
+{
+  "name": "dsh-remote-lan-server",
+  "version": "0.1.1",
+  "description": "DSH-Remote-LAN server half: LAN HTTP control surface for a remote DSH host (auth + in-process session/job gateway). Install on the desktop DSH (Windows/macOS/Linux).",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "remote",
+    "lan"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./plugin.js",
+  "dsh": {},
+  "exports": {
+    ".": "./plugin.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "plugin.js",
+    "src/",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/schemastery": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.0"
+  }
+}
